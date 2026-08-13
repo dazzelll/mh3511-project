@@ -3,7 +3,7 @@
 Statistical analysis of medical insurance charges for 1,337 beneficiaries in the US using R, exploring which demographic and lifestyle factors significantly affect healthcare costs. Completed as a group project for MH3511 Data Analysis with Computer at Nanyang Technological University. Full project can be seen in `project submission.pdf`.
 
 ## Overview
-Using a Kaggle dataset of individual medical costs, this project investigates:
+Using a Kaggle dataset^1 of individual medical costs, this project investigates:
 
 - Does BMI significantly affect medical insurance charges?
 - Is there a significant difference in charges between male and female beneficiaries?
@@ -27,4 +27,6 @@ Using a Kaggle dataset of individual medical costs, this project investigates:
 - Charges differ significantly by number of dependants, most notably between 0-1 children and 2-3 children
 - The final regression model (age, BMI, children, sex, smoker, region) explains ~76.8% of the variance in log-transformed charges (R² = 0.768)
 
+## References
+Dataset Used: https://www.kaggle.com/datasets/mirichoi0218/insurance
 
